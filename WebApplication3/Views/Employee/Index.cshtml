@@ -1,0 +1,20 @@
+﻿<h2>Employee List</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>ID</th>
+        <th>Full Name</th>
+        <th>Position</th>
+        <th>Salary</th>
+    </tr>
+
+    @foreach (var e in Model)
+    {
+        <tr>
+            <td>@e.Id</td>
+            <td>@e.FullName</td>
+            <td>@e.Position</td>
+            <td>@e.Salary</td>
+        </tr>
+    }
+</table>

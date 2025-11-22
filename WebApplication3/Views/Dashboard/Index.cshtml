@@ -1,0 +1,58 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h1>Welcome to Admin Dashboard</h1>
+
+<div class="card-box">
+    <div class="card">
+        <h2>@ViewBag.TotalCustomers</h2>
+        <p>Total Customers</p>
+    </div>
+
+    <div class="card">
+        <h2>@ViewBag.TotalEmployees</h2>
+        <p>Total Employees</p>
+    </div>
+
+    <div class="card">
+        <h2>@ViewBag.TotalReports</h2>
+        <p>Total Reports</p>
+    </div>
+</div>
+
+<style>
+    .card-box {
+        display: flex;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 230px;
+        padding: 20px;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+        text-align: center;
+        transition: 0.3s;
+    }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 7px 20px rgba(0,0,0,0.4);
+        }
+
+        .card h2 {
+            font-size: 40px;
+            margin: 0;
+            color: darkblue;
+            font-weight: bold;
+        }
+
+        .card p {
+            font-size: 18px;
+            margin: 0;
+            font-weight: bold;
+        }
+</style>

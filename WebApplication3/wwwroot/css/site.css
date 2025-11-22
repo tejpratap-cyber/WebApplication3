@@ -1,0 +1,219 @@
+/* -------------------------------
+   GLOBAL BACKGROUND IMAGE
+--------------------------------*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('https://img.freepik.com/premium-photo/enterprise-resource-management-erp-software-system-business-resources-plan_31965-16006.jpg'); /* <<< your image */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+
+/* -------------------------------
+   LOGIN FORM DESIGN
+--------------------------------*/
+
+/* Center Login Form */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+/* Login Box */
+.login-box {
+    width: 350px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    box-shadow: 0px 0px 25px rgba(0,0,0,0.3);
+    backdrop-filter: blur(8px);
+    animation: fadeIn 1s ease-in-out;
+    border: 2px solid #ffffff55;
+}
+
+    /* Heading */
+    .login-box h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+/* Input Group */
+.input-group {
+    margin-bottom: 15px;
+}
+
+    .input-group label {
+        font-weight: 600;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid #bbb;
+        outline: none;
+        transition: 0.3s;
+    }
+
+        .input-group input:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 8px rgba(0,123,255,0.4);
+        }
+
+/* Error Text */
+.error {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Login Button */
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    .btn-login:hover {
+        background: #0056b3;
+    }
+
+/* Sign up link */
+.signup-text {
+    text-align: center;
+    margin-top: 15px;
+}
+
+    .signup-text a {
+        text-decoration: none;
+        color: #007bff;
+    }
+
+        .signup-text a:hover {
+            text-decoration: underline;
+        }
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* -------------------------------
+   REGISTRATION / LOGIN FORM DESIGN
+--------------------------------*/
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+.form-box {
+    width: 450px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.88);
+    border-radius: 20px;
+    border: 2px solid #ffffff66;
+    backdrop-filter: blur(7px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+    /* Title */
+    .form-box h2 {
+        color: #0056b3;
+        font-weight: 900;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+/* Labels */
+.form-group label {
+    font-weight: 700;
+    color: #003d80;
+}
+
+/* Inputs */
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 2px solid #bbb;
+    border-radius: 12px;
+    outline: none;
+    transition: 0.3s;
+}
+
+    .form-group input:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 8px rgba(0,123,255,0.5);
+    }
+
+/* Button */
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+    .btn-submit:hover {
+        background: #0056b3;
+    }
+
+/* Login/Signup Link */
+.switch-text {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+    .switch-text a {
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .switch-text a:hover {
+            text-decoration: underline;
+        }
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
